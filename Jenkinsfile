@@ -26,7 +26,7 @@ pipeline {
 
         stage('Docker Image Build') {
             steps {
-                bat 'docker build -f app/src/Dockerfile -t %DOCKER_IMAGE% app'
+                bat '"C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe" build -f app/src/Dockerfile -t preranavijaysubhanji/qualibyteshop:v1 app'
             }
         }
 
